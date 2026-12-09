@@ -1,0 +1,82 @@
+:root {
+    --red: #ff0000;
+    --blue: #0000ff;
+    --green: #00ff00;
+}
+
+body {
+    background-color: var(--blue);
+}
+
+:root {--bg:#121213;
+    --tile:#3a3a3c;
+    --abs:#818384;
+    --key:#818384;
+    --ok:#538d4e;
+    --present:#b59f3b
+}
+    
+body{
+    font-family:system-ui,Arial;
+    background:var(--bg);
+    color:#fff;display:flex;
+    align-items:center;
+    justify-content:center;
+    height:100vh;margin:0
+}
+
+.board{
+    display:grid;
+    grid-template-rows:repeat(6,1fr);
+    gap:6px
+}
+
+.row{
+    display:grid;
+    grid-template-columns:repeat(5,64px);
+    gap:6px
+}
+
+.tile{
+    width:64px;
+    height:64px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    background:var(--tile);
+    font-weight:700;
+    font-size:28px;
+    border-radius:6px
+}
+
+.controls{
+    margin-left:24px;
+    display:flex;
+    flex-direction:column;
+    gap:8px
+}
+
+.keyboard{
+    display:grid;
+    grid-template-columns:repeat(10,1fr);
+    gap:6px
+}
+
+.key{
+    padding:10px;
+    border-radius:6px;
+    background:#d3d6da;
+    color:#000;text-align:center;
+    cursor:pointer;
+    user-select:none
+}
+
+.key.wide{
+    grid-column:span 2
+}
+
+.status{
+    margin-top:12px;
+    font-size:14px;
+    color:#ddd
+}
