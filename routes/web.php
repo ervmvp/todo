@@ -10,6 +10,7 @@ Route::view('/', 'welcome');
 Route::view('/why', 'why');
 Route::get('/wordle', fn () => view('wordle'));
 
+// Authentication routes i think
 Route::middleware('guest')->group(function () {
     Route::get('/login', [SessionController::class, 'create'])->name('login');
     Route::post('/login', [SessionController::class, 'store']);
@@ -33,4 +34,5 @@ Route::get('/diaries', [DiariesController::class, 'index']);
 Route::get('/diaries/create', [DiariesController::class, 'create']);
 Route::post('/diaries', [DiariesController::class, 'store']);
 Route::get('/diaries/{diary}', [DiariesController::class, 'show']);
+// es gribu nosauties brooooooo
 
